@@ -9,7 +9,6 @@ November 27 2018 Arlington .NET / Nick Escalona
 * display all order history of a location
 * display all order history of a user
 * display order history sorted by earliest, latest, cheapest, most expensive
-* search users by name
 * save all data to disk in XML format
 * load all data from disk
 
