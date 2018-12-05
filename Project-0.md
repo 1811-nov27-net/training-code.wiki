@@ -9,12 +9,18 @@ November 27 2018 Arlington .NET / Nick Escalona
 * display all order history of a location
 * display all order history of a user
 * display order history sorted by earliest, latest, cheapest, most expensive
-* save all data to disk in XML format
-* load all data from disk
 
 ## structure
+
+### data access
+* Entity Framework database-first scaffold
+* dbcontext and the models in its dbsets should be here
+* repository implementations should be here
+
 ### class library
-* all business logic must be here
+* all business logic should be here
+* use repository pattern to abstract data access in terms of the class library models
+* repository interfaces should be here
 
 ### user interface
 * interactive console application
@@ -48,5 +54,6 @@ November 27 2018 Arlington .NET / Nick Escalona
 
 ## technologies
 * C#/.NET
+* Entity Framework
 * xUnit, NUnit, or MSTest
 * Serilog or NLog
